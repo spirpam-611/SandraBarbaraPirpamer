@@ -19,7 +19,8 @@ function sumar(int $a, int $b): int {
     if ($a < 0 || $b < 0) {
         throw new Exception("No se permiten números negativos.");
     }
-    return $a + $b;
+    //Modificación: cambiamos el orden de los sumandos
+    return $b + $a;
 }
 
 /**
@@ -27,7 +28,7 @@ function sumar(int $a, int $b): int {
  * @param string $usuario Nombre de usuario.
  * @param string $password Contraseña de acceso.
  * @return bool True si las credenciales son correctas, false en caso contrario.
- * @internal El password debe compararse siempre mediante hashes.
+ * //Modificación: eliminamos el elemento internal
  */
 function validarAcceso(string $usuario, string $password): bool {
     if ($usuario === "admin" && $password === "1234") {
@@ -44,6 +45,7 @@ function validarAcceso(string $usuario, string $password): bool {
  * @internal El mensaje está formateado en UTF-8.
  */
 function saludar(string $nombre): string {
-    return "Hola, " . $nombre;
+    //Modificación: cambiamos el saludo de hola a bienvenido/a
+    return "Bienvenido/a, " . $nombre;
 }
 
